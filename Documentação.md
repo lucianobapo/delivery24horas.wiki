@@ -5,7 +5,8 @@ Os custos definidos aqui deverão ser rateados proporcionalmente entre os parcei
 
 1. Conta de Luz
 2. Conta de Água
-3. Telecomunicações:
+3. Imposto do MEI
+4. Telecomunicações:
   * Cloud Hosting do Site
   * Registro de domínio do Site
   * Telefonia e Internet

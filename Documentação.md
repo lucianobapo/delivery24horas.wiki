@@ -9,8 +9,8 @@ Os custos definidos aqui deverão ser rateados proporcionalmente entre os parcei
   * Cloud Hosting do Site
   * Registro de domínio do Site
   * Telefonia e Internet
-    a. Telefone fixo
-    b. Internet Banda Larga
-    c. Telefone Celular
+    1. Telefone fixo
+    2. Internet Banda Larga
+    3. Telefone Celular
 
 
